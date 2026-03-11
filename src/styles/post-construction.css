@@ -1,0 +1,110 @@
+.pc-wrapper {
+  background: #ffffff;
+}
+
+.pc-hero {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.pc-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pc-hero-text {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.pc-hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.pc-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.pc-intro {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.pc-intro h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+.pc-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.pc-section img {
+  /* width: 100%;
+  border-radius: 14px;
+  object-fit: cover; */
+
+  width: 50%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.post-construction-img {
+  justify-self: end;
+}
+.post-construction-text {
+  justify-self: end;
+}
+.pc-text h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.8rem;
+}
+
+.pc-text ul {
+  padding-left: 1.2rem;
+  color: #444;
+}
+
+.pc-text li {
+  margin-bottom: 0.4rem;
+}
+
+/* Flip layout */
+.pc-flip {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* CTA */
+.pc-cta {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #f7f9f8;
+  border-radius: 16px;
+}
+
+.pc-cta h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+.pc-cta p {
+  margin-bottom: 1.5rem;
+  color: #0c3b2e;
+}

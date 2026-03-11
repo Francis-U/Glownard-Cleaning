@@ -1,0 +1,131 @@
+.office-wrapper {
+  background: #ffffff;
+}
+
+/* Banner */
+.office-banner {
+  position: relative;
+  height: 60vh;
+  overflow: hidden;
+}
+
+.office-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.office-banner-text {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 3rem;
+}
+
+.office-banner-text h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.office-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.office-intro {
+  text-align: center;
+  margin-bottom: 4rem;
+  font-size: 1.2rem;
+}
+
+.office-intro h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+/* Sections */
+.office-section {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.office-section img {
+  width: 50%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 14px;
+  /* justify-self: end; */
+}
+.office-section-img {
+  justify-self: end;
+}
+
+.office-flip {
+  grid-template-columns: 1.2fr 1fr;
+}
+.office-flip .office-text {
+  justify-self: end;
+}
+
+.office-text h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.6rem;
+}
+
+.office-text ul {
+  padding-left: 1.2rem;
+}
+
+.office-text li {
+  margin-bottom: 0.4rem;
+  color: #444;
+}
+
+/* Extra */
+.office-extra {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.office-extra h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.5rem;
+}
+
+/* CTA */
+.office-cta {
+  text-align: center;
+  background: #f7f9f8;
+  padding: 3.5rem 2rem;
+  border-radius: 18px;
+}
+
+.office-cta h2 {
+  color: #0c3b2e;
+  margin-bottom: 0.8rem;
+}
+.office-btn {
+  display: inline-block;
+  position: relative; /* not absolute */
+  z-index: 1;
+  margin-top: 1rem;
+}
+/* Responsive */
+@media (max-width: 900px) {
+  .office-section,
+  .office-flip {
+    grid-template-columns: 1fr;
+  }
+
+  .office-banner-text h1 {
+    font-size: 2.2rem;
+  }
+}

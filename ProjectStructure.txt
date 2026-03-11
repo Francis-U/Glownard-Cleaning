@@ -1,0 +1,14 @@
+src/
+ ├─ assets/
+ │   ├─ before1.jpg
+ │   ├─ after1.jpg
+ │   ├─ before2.jpg
+ │   ├─ after2.jpg
+ ├─ components/
+ │   ├─ Hero.jsx
+ │   ├─ Navbar.jsx
+ │   ├─ Services.jsx
+ │   ├─ Footer.jsx
+ ├─ App.jsx
+ ├─ main.jsx
+ └─ index.css

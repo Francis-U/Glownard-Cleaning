@@ -1,0 +1,242 @@
+.upholstery-wrapper {
+  background: #ffffff;
+}
+
+/* HERO */
+.upholstery-hero {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.upholstery-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.upholstery-hero-text {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+}
+
+.upholstery-hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+/* CONTENT */
+.upholstery-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.upholstery-intro {
+  text-align: center;
+  margin-bottom: 4rem;
+  font-size: 1.2rem;
+}
+
+.upholstery-intro h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+.upholstery-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.upholstery-section img {
+  width: 70%;
+  height: 180px;
+
+  border-radius: 14px;
+  object-fit: fill;
+  /* object-fit: cover; */
+}
+.flex-end-components {
+  justify-self: end;
+}
+
+.upholstery-text h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.8rem;
+}
+
+.upholstery-text ul {
+  padding-left: 1.2rem;
+  color: #444;
+  font-size: 1.2rem;
+}
+
+.upholstery-text li {
+  margin-bottom: 0.4rem;
+}
+
+.upholstery-flip {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* BEFORE & AFTER FADE SLIDER */
+.upholstery-before-after {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.fade-slider {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: 420px;
+  margin: 2rem auto 1.5rem;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.12);
+}
+
+.fade-slide {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(1.02);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fade-slider {
+    height: 280px;
+  }
+}
+
+/* Upholstery Cleaning Process */
+.upholstery-process {
+  margin-top: 4rem;
+}
+
+.upholstery-process h2 {
+  font-size: 2rem;
+  color: #0c3b2e;
+  margin-bottom: 2rem;
+}
+
+/* Checklist */
+.process-checklist {
+  list-style: none;
+  padding: 0;
+  max-width: 900px;
+}
+
+.process-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  margin-bottom: 1.6rem;
+}
+
+.checkmark {
+  min-width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(25, 169, 116, 0.15);
+  color: #19a974;
+  font-size: 1.2rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.2rem;
+}
+
+.process-checklist strong {
+  display: block;
+  font-size: 1.05rem;
+  color: #0c3b2e;
+  margin-bottom: 0.25rem;
+}
+
+.process-checklist p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .upholstery-process h2 {
+    font-size: 1.7rem;
+  }
+
+  .process-checklist li {
+    gap: 0.9rem;
+  }
+}
+
+@keyframes fadeSwap {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  50%,
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* CTA */
+.upholstery-cta {
+  margin-top: 2rem;
+  background: #f7f9f8;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.upholstery-cta h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+.upholstery-cta p {
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .upholstery-section {
+    grid-template-columns: 1fr;
+  }
+
+  .upholstery-hero-text h1 {
+    font-size: 2.2rem;
+  }
+}

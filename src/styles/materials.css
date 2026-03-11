@@ -1,0 +1,134 @@
+.materials-wrapper {
+  background: #ffffff;
+}
+
+/* HERO */
+.materials-hero {
+  position: relative;
+  height: 65vh;
+  min-height: 420px;
+}
+
+.materials-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.materials-hero-text {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.materials-hero-text h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.materials-hero-text p {
+  font-size: 1.1rem;
+  max-width: 600px;
+}
+
+/* CONTENT */
+.materials-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.materials-intro {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 3.5rem;
+}
+
+.materials-intro h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+/* SECTIONS */
+.materials-section {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 4.5rem;
+}
+
+.materials-section img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.materials-flip {
+  grid-template-columns: 1.1fr 1fr;
+}
+
+.materials-text h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.8rem;
+}
+
+.materials-text ul {
+  padding-left: 1.2rem;
+}
+
+.materials-text li {
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+/* KIT BOX */
+.materials-kit {
+  margin-top: 1.2rem;
+  background: #f6f9f8;
+  padding: 1.2rem;
+  border-radius: 14px;
+}
+
+.materials-kit h4 {
+  margin-bottom: 0.6rem;
+}
+
+/* CTA */
+.materials-cta {
+  text-align: center;
+  background: #0c3b2e;
+  color: #fff;
+  padding: 3.5rem 2rem;
+  border-radius: 22px;
+}
+
+.materials-cta h2 {
+  margin-bottom: 0.6rem;
+}
+
+.materials-cta p {
+  margin-bottom: 1.4rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .materials-section,
+  .materials-flip {
+    grid-template-columns: 1fr;
+  }
+
+  .materials-section img {
+    height: 300px;
+  }
+
+  .materials-hero-text h1 {
+    font-size: 2.1rem;
+  }
+}

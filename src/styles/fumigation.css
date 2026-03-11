@@ -1,0 +1,140 @@
+.fumigation-wrapper {
+  background: #ffffff;
+}
+
+/* HERO */
+.fumigation-hero {
+  position: relative;
+  height: 65vh;
+  min-height: 420px;
+}
+
+.fumigation-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fumigation-hero-text {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.fumigation-hero-text h1 {
+  font-size: 2.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.fumigation-hero-text p {
+  font-size: 1.1rem;
+  max-width: 600px;
+}
+
+/* CONTENT */
+.fumigation-content {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.fumigation-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 3.5rem;
+}
+
+.fumigation-intro h2 {
+  color: #0c3b2e;
+  margin-bottom: 1rem;
+}
+
+/* SECTIONS */
+.fumigation-section {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 4.5rem;
+}
+
+.fumigation-section img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.fumigation-flip {
+  grid-template-columns: 1.1fr 1fr;
+}
+
+.fumigation-text h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.8rem;
+}
+
+.fumigation-text ul {
+  padding-left: 1.2rem;
+}
+
+.fumigation-text li {
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+/* EXTRA INFO */
+.fumigation-extra {
+  background: #f6f9f8;
+  padding: 2rem;
+  border-radius: 18px;
+  margin-bottom: 4rem;
+}
+
+.fumigation-extra h3 {
+  color: #0c3b2e;
+  margin-bottom: 0.4rem;
+}
+
+.fumigation-extra p {
+  margin-bottom: 1.2rem;
+  color: #444;
+}
+
+/* CTA */
+.fumigation-cta {
+  text-align: center;
+  background: #0c3b2e;
+  color: #ffffff;
+  padding: 3.5rem 2rem;
+  border-radius: 22px;
+}
+
+.fumigation-cta h2 {
+  margin-bottom: 0.6rem;
+}
+
+.fumigation-cta p {
+  margin-bottom: 1.4rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .fumigation-section,
+  .fumigation-flip {
+    grid-template-columns: 1fr;
+  }
+
+  .fumigation-section img {
+    height: 300px;
+  }
+
+  .fumigation-hero-text h1 {
+    font-size: 2.1rem;
+  }
+}
